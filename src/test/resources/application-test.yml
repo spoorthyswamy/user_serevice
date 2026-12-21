@@ -1,0 +1,8 @@
+# Test Profile Configuration
+# Loaded via @ActiveProfiles("test") integration
+spring:
+  messages:
+    basename: messages_test
+logging:
+  level:
+    com.lpu: DEBUG

@@ -1,0 +1,61 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.lpu:user-service >------------------------
+[INFO] Building user-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ user-service ---
+[INFO] Deleting C:\Users\eswar\Documents\omnicharge\user-service\target
+[INFO] 
+[INFO] --- jacoco:0.8.11:prepare-agent (prepare-agent) @ user-service ---
+[INFO] argLine set to -javaagent:C:\\Users\\eswar\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\eswar\\Documents\\omnicharge\\user-service\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ user-service ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ user-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 24 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ user-service ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ user-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ user-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.lpu.user_service.UserServiceTest
+16:39:38.400 [main] INFO com.lpu.user_service.service.UserService -- User 1 status toggled to: false
+16:39:38.430 [main] INFO com.lpu.user_service.service.UserService -- Password reset for: test@gmail.com
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+16:39:38.476 [main] INFO com.lpu.user_service.service.UserService -- Registered user: test@gmail.com
+16:39:38.486 [main] INFO com.lpu.user_service.service.UserService -- Password reset requested for: test@gmail.com
+16:39:38.491 [main] INFO com.lpu.user_service.service.UserService -- Registered admin: admin@lpu.com
+16:39:38.501 [main] INFO com.lpu.user_service.service.UserService -- User 1 status toggled to: true
+16:39:38.549 [main] INFO com.lpu.user_service.service.UserService -- User deleted. ID: 1
+16:39:38.563 [main] INFO com.lpu.user_service.service.UserService -- Registered user: test@gmail.com
+16:39:38.568 [main] INFO com.lpu.user_service.service.UserService -- Login: test@gmail.com
+16:39:38.580 [main] INFO com.lpu.user_service.service.UserService -- Password updated for: test@gmail.com
+16:39:38.586 [main] INFO com.lpu.user_service.service.UserService -- Registered user: test@gmail.com
+16:39:38.590 [main] INFO com.lpu.user_service.service.UserService -- Profile updated for: test@gmail.com
+16:39:38.594 [main] INFO com.lpu.user_service.service.UserService -- Profile updated for: test@gmail.com
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.466 s -- in com.lpu.user_service.UserServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.326 s
+[INFO] Finished at: 2026-03-29T16:39:38+05:30
+[INFO] ------------------------------------------------------------------------
